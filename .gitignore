@@ -1,8 +1,7 @@
 *
 !.gitignore
-<<<<<<< HEAD
 !lesson01.py
-=======
 !gg.py
 
->>>>>>> main
+!lesson191.py
+!lesson_def.py
