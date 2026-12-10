@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Task 1
 # user_word = input("Введите слова:")
 # user_number = int(input('Введите число'))
@@ -24,7 +23,6 @@ for i in emails_test:
 
 
 print(emails)
-=======
 # user_index = int(input('Введите индекс:'))
 # user_text = input('Введите рядок:')
 #
@@ -94,6 +92,4 @@ print(emails)
 #     else:
 #         other += user_slova
 # print(gerund,past_tense,vowel_start,other)
-#
->>>>>>> main
 
