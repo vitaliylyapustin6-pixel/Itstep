@@ -1,4 +1,7 @@
 *
 !.gitignore
+!lesson01.py
 !gg.py
 
+!lesson191.py
+!lesson_def.py
