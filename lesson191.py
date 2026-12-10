@@ -92,4 +92,3 @@ print(emails)
 #     else:
 #         other += user_slova
 # print(gerund,past_tense,vowel_start,other)
-
