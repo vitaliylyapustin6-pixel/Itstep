@@ -24,6 +24,7 @@
 
 # Task 3
 
+
 # def things(day,month:str,essential_items=['паспорт', 'зарядка', 'гроші'],extra=[]) -> None:
 #     if month in('Декабрь','Январь','Февраль'):
 #         essential_items.extend(['Шапка','Перчатки'])
@@ -45,3 +46,20 @@
 #     return essential_items
 # print(things(8,'Декабрь'))
 # 
+def things(day,month:str,essential_items=['паспорт', 'зарядка', 'гроші'],extra=[]) -> None:
+    if month in('Декабрь','Январь','Февраль'):
+        essential_items.extend(['Шапка','Перчатки'])
+
+    elif month in('Июнь','Июль','Август'):
+        essential_items.extend(['Крем','Очки'])
+
+    elif month in ('сентябрь','ноябрь','октябрь'):
+        essential_items.append('Дощовик')
+
+    if day > 7:
+            if 'Одежда ' not in essential_items:
+                essential_items.append('Одежда')
+                extra.append('Дополнитильная одежда')
+
+    return essential_items
+print(things(8,'Декабрь'))
