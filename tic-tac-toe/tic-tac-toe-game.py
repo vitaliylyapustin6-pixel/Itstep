@@ -21,7 +21,7 @@ def user_move() -> None:
     while True:
         stroke = int(input('999 -> Выход ; Введите ход:'))
         if stroke == 999:
-            print('Вы закончили играть')
+            print('Вы закончили играть!')
             return
         if drawing[stroke] == '0':
             drawing[stroke] = 'x'
