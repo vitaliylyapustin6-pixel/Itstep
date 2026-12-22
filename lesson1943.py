@@ -1,4 +1,4 @@
-# Task 1
+# Taskk 1
 def describe_product(name, price, currency="грн", available=True):
     print(f"Товар: {name}")
     print(f"Ціна: {price} {currency}")
