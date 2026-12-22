@@ -8,11 +8,12 @@
 #     borad = []
 #     for i in range(side):
 #         borad.append([symbol] * side)
+#
 #     if not is_full:
 #         for i in range(1, side - 1):
 #             for j in range(1, side - 1):
 #                 borad[i][j] = " "
-#     for i in borad:
+#     for row in borad:
 #         print(i)
 # draw_square(5,'#',False)
 
@@ -25,7 +26,8 @@ def order_coffee():
         if number == 2:
             coffee_name = input('Введите назвнаие кофе:')
             quantity = int(input('Введите количество'))
-            get_coffee_price(quantity,coffee_name)
+            total_pice = get_coffee_price(quantity,coffee_name)
+            print(f'Цена вышего заказа: {total_pice}')
         if number == 3:
             break
 def show_menu():
@@ -35,14 +37,18 @@ def show_menu():
     print("● Капучино – 90 грн")
     print("● Латте – 100 грн")
 
-def get_coffee_price(cups_count: int, name_cups: str):
-    if name_cups == 'Еспресо':
-        print(cups_count * 60)
-    if name_cups == 'Американо':
-        print(cups_count * 75)
-    if name_cups == 'Капучино':
-        print(cups_count * 90)
-    if name_cups == 'Латте':
-        print(cups_count * 100)
 
-order_coffee()
+def get_coffee_price(cups_count: int, name_cups: str) -> int:
+    if name_cups == 'Еспресо':
+        return cups_count * 60
+    if name_cups == 'Американо':
+        return cups_count * 75
+    if name_cups == 'Капучино':
+        return cups_count * 90
+    if name_cups == 'Латте':
+        return cups_count * 100
+
+
+def main():
+    order_coffee()
+main()
